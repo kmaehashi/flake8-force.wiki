@@ -7,6 +7,7 @@ Welcome to the flake8-force wiki!
 * Make archives and upload.
 
 ```sh
+pip install -U pip setuptools twine
 python setup.py sdist bdist_wheel
 twine upload dist/*
 ```
